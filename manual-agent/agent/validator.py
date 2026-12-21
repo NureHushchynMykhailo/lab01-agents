@@ -12,7 +12,8 @@ ALLOWED_ACTIONS: dict[str, set[str]] = {
 
 def validate_decision(decision: dict) -> None:
     action = decision.get("action")
-    if action not in ALLOWED_ACTIONS:
+
+    if not isinstance(action, str) or action not in ALLOWED_ACTIONS:
         raise DecisionError(f"unknown action: {action!r}")
 
     arguments = decision.get("arguments")

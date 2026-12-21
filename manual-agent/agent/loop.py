@@ -75,6 +75,7 @@ def run_agent(goal: str, decide: DecideFn = get_decision,
         try:
             state.llm_calls += 1                       # OBSERVE + REASON
             decision = decide(state.goal, state.observations, state.step, max_steps)
+            state.llm_calls += decision.pop("_attempts", 1) - 1
             validate_decision(decision)                # VALIDATE
             observation = execute_action(decision, state)   # ACT
             record.update(action=decision["action"],

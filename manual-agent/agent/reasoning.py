@@ -114,7 +114,9 @@ def get_decision(
                     response_mime_type="application/json",
                 ),
             )
-            return parse_decision(response.text)
+            decision = parse_decision(response.text)
+            decision["_attempts"] = attempt
+            return decision
 
         except genai_errors.APIError as exc:
             code = getattr(exc, "code", None)
