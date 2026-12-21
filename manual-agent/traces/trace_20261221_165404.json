@@ -1,0 +1,17 @@
+{
+  "goal": "Чим відрізняються merge, rebase і cherry-pick?",
+  "stop_reason": "llm_error",
+  "steps": 1,
+  "llm_calls": 1,
+  "final_answer": "Агент зупинився: модель недоступна (API error 503: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}).",
+  "trace": [
+    {
+      "step": 1,
+      "action": "llm_error",
+      "arguments": null,
+      "decision_summary": "",
+      "observation": "FATAL: API error 503: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+      "seconds": 26.41
+    }
+  ]
+}
